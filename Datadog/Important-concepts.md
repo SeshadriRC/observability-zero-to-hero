@@ -1,1 +1,1 @@
-- [Dashboard Creation in Datadog](https://github.com/SeshadriRC/observability-zero-to-hero/blob/main/Datadog/Topics/Dashboard-creation.md#how-to-create-a-dashboard-in-datadog--step-by-step)
+- [Dashboard Creation](https://github.com/SeshadriRC/observability-zero-to-hero/blob/main/Datadog/Topics/Dashboard-creation.md#how-to-create-a-dashboard-in-datadog--step-by-step)
